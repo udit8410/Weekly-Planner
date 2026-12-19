@@ -1,0 +1,16 @@
+{
+  "name": "weekly-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly Planner - installable PWA with push reminders",
+  "scripts": {
+    "vapid": "node scripts/generate-vapid.mjs",
+    "dev": "npx vercel dev"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@upstash/redis": "^1.34.0",
+    "web-push": "^3.6.7"
+  }
+}
